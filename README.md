@@ -1,7 +1,6 @@
 # Joschka Weinhold – personal website
 
-Static personal presentation page (HTML + CSS, no build step), based on the layout of
-[aa6dcc.github.io](https://github.com/aa6dcc/aa6dcc.github.io).
+Static personal presentation page (HTML + CSS, no build step)
 
 ## Files
 
