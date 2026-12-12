@@ -13,7 +13,7 @@ body {
 }
 
 .container {
-  max-width: 1200px;
+  max-width: 1440px;
   margin: 0 auto;
   padding: 20px;
 }
@@ -416,4 +416,104 @@ img.experience-logo {
   height: 20px;
   object-fit: contain;
   border-radius: 3px;
+}
+
+/* ---------- Two-column layout: CV left, Projects right ---------- */
+.main-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  gap: 30px;
+  align-items: start;
+}
+
+.projects-column {
+  position: sticky;
+  top: 20px;
+  max-height: calc(100vh - 40px);
+  overflow-y: auto;
+  border-radius: 15px;
+}
+
+.projects-list {
+  display: grid;
+  gap: 16px;
+}
+
+.project-card {
+  background: rgba(255, 255, 255, 0.8);
+  border-radius: 10px;
+  padding: 18px 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  border-left: 4px solid #667eea;
+  transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-3px);
+}
+
+.project-title {
+  font-size: 1.15em;
+  font-weight: 600;
+  color: #333;
+}
+
+.project-meta {
+  color: #666;
+  font-size: 0.85em;
+  margin-bottom: 8px;
+}
+
+.project-desc {
+  font-size: 0.95em;
+  color: #444;
+}
+
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.project-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  text-decoration: none;
+  font-size: 0.85em;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.project-link:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+
+.project-link img {
+  width: 18px;
+  height: 18px;
+  background: white;
+  border-radius: 50%;
+}
+
+.project-link .material-symbols-outlined {
+  font-size: 18px;
+}
+
+@media (max-width: 1000px) {
+  .main-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .projects-column {
+    position: static;
+    max-height: none;
+    overflow: visible;
+  }
 }
