@@ -38,6 +38,9 @@
       </div>
     </div>
 
+    <!-- Two-column layout: CV on the left, Projects on the right (stacks on mobile) -->
+    <div class="main-layout">
+
     <!-- Content Section -->
     <div class="content">
 
@@ -247,6 +250,51 @@
 
         </div>
       </section>
+
+    </div>
+
+    <!-- Projects Column
+         To add a project, copy one <article class="project-card"> block below and edit it:
+           - title, period/tags and description
+           - PDF: put the file in documents/projects/ and point the "Report (PDF)" link at it
+           - GitHub: set the "GitHub" link to the repository URL
+         Delete any link you don't need. Cards appear in the order they are written. -->
+    <aside class="projects-column">
+      <section class="section">
+        <h2 class="section-title">Projects</h2>
+        <div class="projects-list">
+
+          <article class="project-card">
+            <h3 class="project-title">Autocall Pricer (Monte Carlo)</h3>
+            <p class="project-meta">Placeholder · Python</p>
+            <p class="project-desc">Monte Carlo pricing of autocallable notes with barrier monitoring, Greeks by finite differences and a short sensitivity study.</p>
+            <div class="project-links">
+              <a class="project-link" href="documents/projects/example_project.pdf" target="_blank" rel="noopener"><span class="material-symbols-outlined">picture_as_pdf</span>Report (PDF)</a>
+              <a class="project-link" href="https://github.com/jojoruwe" target="_blank" rel="noopener"><img src="Image/icon_github.png" alt="">GitHub</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <h3 class="project-title">Volatility Surface Calibration</h3>
+            <p class="project-meta">Placeholder · Python, SVI</p>
+            <p class="project-desc">Calibration of an SVI parametrisation to listed option quotes, with arbitrage checks and plots of the fitted surface.</p>
+            <div class="project-links">
+              <a class="project-link" href="documents/projects/example_project.pdf" target="_blank" rel="noopener"><span class="material-symbols-outlined">picture_as_pdf</span>Report (PDF)</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <h3 class="project-title">Machine Learning for Credit Risk</h3>
+            <p class="project-meta">Placeholder · Python, scikit-learn</p>
+            <p class="project-desc">Comparison of logistic regression and gradient boosting for default prediction, with feature importance and model validation.</p>
+            <div class="project-links">
+              <a class="project-link" href="https://github.com/jojoruwe" target="_blank" rel="noopener"><img src="Image/icon_github.png" alt="">GitHub</a>
+            </div>
+          </article>
+
+        </div>
+      </section>
+    </aside>
 
     </div>
 
